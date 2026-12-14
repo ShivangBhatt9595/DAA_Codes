@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-14T14:48:38.069Z",
+  "updatedAt": "2026-12-14T14:48:50.969Z",
   "problems": [
     {
       "frontendId": "119",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0119-pascals-triangle-ii/0119-pascals-triangle-ii.py",
           "sha": "9d6f1fa0250fe8273c086af700fc7a6170166cd9",
           "lastSyncedAt": "2026-12-14T14:48:38.069Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "338",
+      "title": "Counting Bits",
+      "slug": "counting-bits",
+      "problemName": "0338-counting-bits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/counting-bits/",
+      "folderPath": "LeetCode/0338-counting-bits/",
+      "readmePath": "LeetCode/0338-counting-bits/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0338-counting-bits.py",
+          "path": "LeetCode/0338-counting-bits/0338-counting-bits.py",
+          "sha": "1b29d938d081f498239ec16e9ce7bb7903b21cdf",
+          "lastSyncedAt": "2026-12-14T14:48:50.969Z"
         }
       ]
     }
