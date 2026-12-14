@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "array",
+    "name": "Array",
+    "tagId": "5"
+  },
+  "updatedAt": "2026-12-14T14:48:38.069Z",
+  "problems": [
+    {
+      "frontendId": "119",
+      "title": "Pascal's Triangle II",
+      "slug": "pascals-triangle-ii",
+      "problemName": "0119-pascals-triangle-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle-ii/",
+      "folderPath": "LeetCode/0119-pascals-triangle-ii/",
+      "readmePath": "LeetCode/0119-pascals-triangle-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0119-pascals-triangle-ii.py",
+          "path": "LeetCode/0119-pascals-triangle-ii/0119-pascals-triangle-ii.py",
+          "sha": "9d6f1fa0250fe8273c086af700fc7a6170166cd9",
+          "lastSyncedAt": "2026-12-14T14:48:38.069Z"
+        }
+      ]
+    }
+  ]
+}
